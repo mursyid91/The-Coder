@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Display</title>
+    <style>
+      /* div {
+        color: blue;
+        display: inline-block;
+      } */
+      section {
+        border: 1px solid black;
+        width: 600px;
+        height: 600px;
+        /*display: flex;
+        /*flex-direction: row; /*untuk menyusun konten kebawah*/
+        /* flex-wrap: nowrap; /* menyusun konten ke kanan*/
+        /*justify-content: space-between; /*space-around :memberikan jarak pada margin dan ke konten
+        between : memberikan jarak konten ke konten*/
+        /*align-items: flex-start; /*flexend :membuat konten ke bawah rapat dengan margin flexstart : membuat konten keatas rapat dengan margin*/
+        display: grid; /*menjadikan kotak penuh*/
+        grid-template-columns: 1fr 2fr; /*menjadikan persegi seperti foto sesuai dengan frame mengatur kolom*/
+        grid-template-areas:
+          "satu satu"
+          "dua tiga"
+          "empat lima";
+      }
+      div {
+        /* width: 100px;
+        height: 100px; */
+        background-color: yellow;
+        border: 1px solid;
+      }
+      #satu {
+        grid-area: satu;
+      }
+      #dua {
+        grid-area: dua;
+      }
+      #tiga {
+        grid-area: tiga;
+      }
+      #empat {
+        grid-area: empat;
+      }
+      #lima {
+        grid-area: lima;
+      }
+    </style>
+  </head>
+  <body>
+    <section>
+      <div id="satu">1</div>
+      <div id="dua">2</div>
+      <div id="tiga">3</div>
+      <div id="empat">4</div>
+      <div id="lima">5</div>
+    </section>
+    <!-- <section>
+      Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsam excepturi doloremque
+      <div>Display</div>
+      deserunt iste tenetur expedita voluptatem quas pariatur iure voluptas?
+    </section> -->
+  </body>
+</html>
